@@ -1,0 +1,677 @@
+
+/* CONFIGURACION GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101019;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* MENU */
+
+header {
+    background-color: #191923;
+    padding: 22px 8%;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #9b65ff;
+}
+
+.enlaces {
+    display: flex;
+    gap: 25px;
+}
+
+.enlaces a {
+    color: #ccccd6;
+    text-decoration: none;
+}
+
+.enlaces a:hover {
+    color: #a77aff;
+}
+
+/* PORTADA */
+
+.portada {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 90px 10%;
+    gap: 40px;
+}
+
+.portada-texto {
+    max-width: 550px;
+}
+
+.etiqueta {
+    color: #a77aff;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: #a77aff;
+}
+
+.portada-texto p {
+    color: #c4c4d0;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #8050df;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: #a77aff;
+}
+
+.portada-imagen {
+    width: 45%;
+}
+
+.portada-imagen img {
+    width: 100%;
+    border-radius: 18px;
+}
+
+/* INTRODUCCION */
+
+.introduccion {
+    text-align: center;
+    padding: 55px 15%;
+}
+
+.introduccion h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.introduccion > p:last-child {
+    color: #c4c4d0;
+    line-height: 1.7;
+}
+
+/* TARJETAS DE LAS FASES */
+
+.fases {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 50px 8%;
+}
+
+.tarjeta {
+    background-color: #1d1d2a;
+    border: 1px solid #343044;
+    border-radius: 15px;
+    padding: 30px;
+    flex: 1;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    border-color: #a77aff;
+}
+
+.tarjeta span {
+    color: #a77aff;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.tarjeta h3 {
+    margin: 20px 0;
+    font-size: 23px;
+}
+
+.tarjeta p {
+    color: #c4c4d0;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.tarjeta strong {
+    color: #a77aff;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    text-align: center;
+    background-color: #191923;
+    padding: 25px;
+    color: #aaaabb;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 750px) {
+
+    .menu {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .enlaces {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .portada {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .portada-imagen {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 45px;
+    }
+
+    .fases {
+        flex-direction: column;
+    }
+}
+
+/* FASE 1 - ANTICIPACION */
+
+.fase-portada {
+    padding: 80px 10%;
+    background: linear-gradient(120deg, #191923, #29203d);
+}
+
+.fase-portada h1 {
+    font-size: 60px;
+    margin: 20px 0;
+}
+
+.fase-portada h1 span {
+    color: #a77aff;
+}
+
+.fase-portada > p:last-child {
+    color: #ccccd6;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.contenido-fase {
+    padding: 55px 10%;
+}
+
+.contenido-fase h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.descripcion-seccion {
+    color: #c4c4d0;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* BLOQUE DE INFORMACION */
+
+.bloque-informacion {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.bloque-informacion img {
+    width: 45%;
+    border-radius: 15px;
+}
+
+.bloque-informacion p {
+    color: #c4c4d0;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* GALERIA */
+
+.galeria-blender {
+    display: flex;
+    gap: 25px;
+}
+
+.ejemplo {
+    flex: 1;
+    background-color: #1d1d2a;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.ejemplo img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.ejemplo h3,
+.ejemplo p {
+    margin: 15px 18px;
+}
+
+.ejemplo p {
+    color: #c4c4d0;
+    line-height: 1.6;
+}
+
+/* INTERFAZ */
+
+.interfaz {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.interfaz-item {
+    background-color: #1d1d2a;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 4px solid #a77aff;
+}
+
+.interfaz-item h3 {
+    margin-bottom: 12px;
+    color: #a77aff;
+}
+
+.interfaz-item p {
+    color: #c4c4d0;
+    line-height: 1.6;
+}
+
+/* ACTIVIDAD */
+
+.actividad {
+    background-color: #171721;
+}
+
+.pregunta {
+    background-color: #222230;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.pregunta h3 {
+    margin-bottom: 18px;
+}
+
+.pregunta label {
+    display: block;
+    color: #ccccd6;
+    margin: 13px 0;
+    cursor: pointer;
+}
+
+.pregunta input {
+    margin-right: 10px;
+    accent-color: #a77aff;
+}
+
+#resultado {
+    margin-top: 20px;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+/* NAVEGACION */
+
+.navegacion-fases {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 10%;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 750px) {
+
+    .bloque-informacion,
+    .galeria-blender {
+        flex-direction: column;
+    }
+
+    .bloque-informacion img {
+        width: 100%;
+    }
+
+    .interfaz {
+        grid-template-columns: 1fr;
+    }
+
+    .fase-portada h1 {
+        font-size: 42px;
+    }
+
+    .navegacion-fases {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+/* FASE 2 - CONSTRUCCION */
+
+/* PASOS DEL TUTORIAL */
+
+.pasos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.paso {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background-color: #1d1d2a;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 4px solid #a77aff;
+}
+
+.paso span {
+    background-color: #8050df;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 12px 16px;
+    border-radius: 8px;
+}
+
+.paso h3 {
+    margin-bottom: 10px;
+    color: #a77aff;
+}
+
+.paso p {
+    color: #c4c4d0;
+    line-height: 1.7;
+}
+
+/* IMAGEN DEL PROYECTO */
+
+.imagen-proyecto {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 15px 0;
+}
+
+/* AJUSTES PARA LAS IMAGENES */
+
+.ejemplo img {
+    object-fit: cover;
+}
+
+.bloque-informacion img {
+    object-fit: cover;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 750px) {
+
+    .paso {
+        flex-direction: column;
+    }
+
+}
+
+/* FASE 3 - CONSOLIDACION */
+
+/* LISTA DE EVIDENCIAS */
+
+.lista-evidencias {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background-color: #1d1d2a;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.lista-evidencias label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ccccd6;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.lista-evidencias input {
+    width: 18px;
+    height: 18px;
+    accent-color: #a77aff;
+    cursor: pointer;
+}
+
+#progreso-evidencias {
+    margin-top: 20px;
+    color: #a77aff;
+    font-weight: bold;
+}
+
+/* CIERRE DE LA FASE */
+
+.cierre-fase {
+    text-align: center;
+    padding: 80px 15%;
+    background: linear-gradient(120deg, #211936, #34204c);
+}
+
+.cierre-fase h2 {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.cierre-fase > p:not(.etiqueta) {
+    color: #d0c9dc;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 750px) {
+
+    .cierre-fase {
+        padding: 60px 8%;
+    }
+
+    .cierre-fase h2 {
+        font-size: 28px;
+    }
+
+    .lista-evidencias {
+        padding: 20px;
+    }
+
+}
+
+/* PAGINA DE RECURSOS */
+
+/* TABLA DE ATAJOS */
+
+.tabla-recursos {
+    overflow-x: auto;
+    border-radius: 12px;
+    background-color: #1d1d2a;
+}
+
+.tabla-recursos table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabla-recursos th {
+    background-color: #8050df;
+    color: white;
+    padding: 18px;
+}
+
+.tabla-recursos td {
+    padding: 16px 18px;
+    color: #ccccd6;
+    border-bottom: 1px solid #363444;
+}
+
+.tabla-recursos td:first-child {
+    color: #b895ff;
+    font-weight: bold;
+}
+
+.tabla-recursos tr:hover {
+    background-color: #292638;
+}
+
+.nota-recursos {
+    color: #a9a5b7;
+    font-size: 13px;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+/* CONSEJOS */
+
+.consejos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.consejo {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background-color: #1d1d2a;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 4px solid #a77aff;
+}
+
+.consejo span {
+    background-color: #8050df;
+    color: white;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.consejo h3 {
+    color: #a77aff;
+    margin-bottom: 10px;
+}
+
+.consejo p {
+    color: #ccccd6;
+    line-height: 1.7;
+}
+
+/* ENLACES DE RECURSOS */
+
+.recursos-enlaces {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.recurso {
+    background-color: #1d1d2a;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 4px solid #a77aff;
+}
+
+.recurso h3 {
+    margin-bottom: 15px;
+    color: #a77aff;
+}
+
+.recurso p {
+    color: #ccccd6;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.recurso a {
+    color: #b895ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.recurso a:hover {
+    color: white;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 750px) {
+
+    .recursos-enlaces {
+        grid-template-columns: 1fr;
+    }
+
+    .consejo {
+        flex-direction: column;
+    }
+
+    .tabla-recursos th,
+    .tabla-recursos td {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+}
